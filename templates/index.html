@@ -8,11 +8,13 @@
 
 {% set data = load_data(path="/templates/pessoas.toml") %}
 
-<ul>
-{% for categoria in data.categorias %}
-    <b>{{categoria}}</b>
-    {% for pessoa in data.pessoas | sort(attribute="nome") %}
-        {% if pessoa.categoria == categoria %}
+<ul style="list-style:none;">
+{% set grupos = data.pessoas | group_by(attribute="categoria") %}
+{% for cat in data.categorias %}
+    {% if grupos is containing(cat.id) %}
+        {% set pessoas = grupos[cat.id] %}
+        <h3>{{cat.nome}}</h3>
+        {% for pessoa in pessoas | sort(attribute="nome") %}
             <li>
                 {{pessoa.nome}}{% if pessoa.misc %} ({{pessoa.misc}}){% endif %}
                 {% if pessoa.website %}
@@ -25,11 +27,11 @@
                     <a href="mailto:{{ pessoa.email }}">[Email]</a>
                 {% endif %}
                 {% if pessoa.lattes %}
-                    <a href="{{ pessoa.lattes | safe }}">[CV Lattes]</a>
+                    <a href="{{ pessoa.lattes | safe }}">[Lattes]</a>
                 {% endif %}
             </li>
-        {% endif %}
-    {% endfor %}
+        {% endfor %}
+    {% endif %}
 {% endfor %}
 </ul>
 

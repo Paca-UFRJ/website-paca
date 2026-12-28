@@ -1,14 +1,16 @@
 +++
-title = "PACA – Grupo de Pesquisa em Linguagens de Programação, Álgebra, Categorias e Algoritmos"
+title = "Grupo de Pesquisa PACA"
 template = "index.html"
 +++
 
-O grupo de pesquisa PACA é sediado no [Instituto de Computação da UFRJ](https://ic.ufrj.br),
+O PACA é o Grupo de Pesquisa em _Linguagens de Programação, Álgebra, Categorias e Algoritmos_.
+Sediado no [Instituto de Computação da UFRJ](https://ic.ufrj.br), estudamos maneiras de
+tornar mais expressivo e acessível o ato de programar e raciocinar formalmente sobre problemas computacionais.
 
-Áreas de interesse
-- Linguagens de Programação (compila
-- Teoria de Categorias
-- Raciocínio calculacional
+Áreas de interesse:
+- Linguagens de Programação (semântica, sistemas de tipos, compiladores)
+- Teoria de Categorias Aplicada (raciocínio diagramático, ...)
+- Raciocínio calculacional (provas equacionais, derivação de programas)
 
 ## Inscrições
 

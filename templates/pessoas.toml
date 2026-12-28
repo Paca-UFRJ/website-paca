@@ -33,15 +33,30 @@ pessoas = [
         lattes = "https://lattes.cnpq.br/5705386762324718",
         categoria = "Professores",
     },
+
     #
     # Outros membros, em ordem alfabética
     #
+
+    # {
+    #     nome = "Arthur Sobrinho",
+    #     misc = "aluno de mestrado",
+    #     categoria = "Alunos",
+    # },
     {
         nome = "Bruno Llacer Trotti",
         email = "brunollacer@hotmail.com",
         github = "https://github.com/brunoccos",
         lattes = "https://lattes.cnpq.br/8796249595867247",
         misc = "aluno de mestrado",
+        categoria = "Alunos",
+    },
+    {
+        nome = "Daniel Kiyoshi Hashimoto",
+        email = "dkhashimoto@ic.ufrj.br",
+        #github = "https://codeberg.org/Shikiyo364/static-memory/",
+        lattes = "https://lattes.cnpq.br/0060250709455836",
+        misc = "aluno de doutorado",
         categoria = "Alunos",
     },
     {
@@ -99,6 +114,16 @@ pessoas = [
         misc = "aluno de mestrado",
         categoria = "Alunos",
     },
+    # {
+    #     nome = "Matheus Duque",
+    #     misc = "aluno de graduação",
+    #     categoria = "Alunos",
+    # },
+    # {
+    #     nome = "Matheus Hack",
+    #     misc = "aluno de graduação",
+    #     categoria = "Alunos",
+    # },
     {
         nome = "Luiz Romário Santana Rios",
         email = "luizromario@ufrj.br",
